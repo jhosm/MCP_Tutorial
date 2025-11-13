@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "mcp-tutorial-server": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/Users/joaomiranda/dev/MCP_Tutorial/build/index.js"]
+    }
+  }
+}
